@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://lorelight.vercel.app"><img src="https://img.shields.io/badge/Lorelight-live-8a4fd8?style=for-the-badge&logo=vercel&logoColor=white" alt="Lorelight live app" /></a>
   <a href="https://stellarmelt.space"><img src="https://img.shields.io/badge/stellarmelt.space-visit-f06fb3?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Stellarmelt website" /></a>
-  <a href="https://jstanoeva.github.io/meltiverse-atlas/"><img src="https://img.shields.io/badge/Meltiverse%20Atlas-explore-f5c542?style=for-the-badge&logo=threedotjs&logoColor=black" alt="Atlas of the Meltiverse" /></a>
+  <a href="https://github.com/JStanoeva/dewy/releases/latest"><img src="https://img.shields.io/badge/Dewy-Android%20APK-ffb8a0?style=for-the-badge&logo=android&logoColor=white" alt="Dewy Android APK" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
@@ -55,13 +55,17 @@ When I'm not coding, I'm writing ***A Construct of Aether and Mind***, two hard 
       <p><a href="https://stellarmelt.space">🌐 stellarmelt.space</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/JStanoeva/meltiverse-atlas">
-        <img src="https://raw.githubusercontent.com/JStanoeva/meltiverse-atlas/main/assets/screenshot.png" alt="Atlas of the Meltiverse: an interactive 3D map of the Fromaggio Prime system" width="100%" />
+      <a href="https://github.com/JStanoeva/dewy">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JStanoeva/dewy/main/docs/images/readme-hero-evening.png" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JStanoeva/dewy/main/docs/images/readme-hero.png" />
+          <img src="https://raw.githubusercontent.com/JStanoeva/dewy/main/docs/images/readme-hero.png" alt="Dewy: the Auth, Today and Me screens on three phones beside the tagline Your skincare ritual, beautifully kept" width="100%" />
+        </picture>
       </a>
-      <h3>🧀 <a href="https://github.com/JStanoeva/meltiverse-atlas">Atlas of the Meltiverse</a></h3>
-      <p>An interactive 3D map of the Fromaggio Prime system. Fly through a cheese nebula, visit golden paradise worlds, read each place's entry in the Lactose Ledger and boop anything you like.</p>
-      <p><code>Three.js</code> <code>JavaScript</code> <code>GitHub Pages</code></p>
-      <p><a href="https://jstanoeva.github.io/meltiverse-atlas/">🌐 Explore the map</a></p>
+      <h3>🫧 <a href="https://github.com/JStanoeva/dewy">Dewy</a></h3>
+      <p><i>Your skincare ritual, beautifully kept.</i> Keep a shelf of the products you own and want, build morning and evening rituals from them, and track each product's shelf life. Snap a new product and Claude reads its label for you, while the whole app glides from morning to evening colors.</p>
+      <p><code>React Native</code> <code>Expo</code> <code>TypeScript</code> <code>Supabase</code> <code>TanStack Query</code> <code>Reanimated</code> <code>Claude API</code> <code>Jest</code></p>
+      <p><a href="https://github.com/JStanoeva/dewy/releases/latest">📱 Download the Android APK</a></p>
     </td>
   </tr>
 </table>
